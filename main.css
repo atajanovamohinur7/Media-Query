@@ -1,0 +1,11 @@
+.box{
+    display: inline-block;
+    justify-content: space-around;
+    gap: 15px;
+    align-items: center;
+    background-color:darkmagenta;
+    width: 173px;
+    height: 100px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
